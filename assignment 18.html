@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Student Admission Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        main {
+            background-color: white;
+            padding: 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        fieldset {
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <a href="#main">Skip to Main Content</a>
+
+    <header>
+        <h1>ABC Engineering College</h1>
+        <p>Student Admission Portal 2026</p>
+    </header>
+
+    <main id="main">
+
+        <h2>Available Courses</h2>
+
+        <table>
+
+            <tr>
+                <th>Course</th>
+                <th>Duration</th>
+                <th>Eligibility</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech</td>
+                <td>4 Years</td>
+                <td>12th Pass</td>
+            </tr>
+
+            <tr>
+                <td>BCA</td>
+                <td>3 Years</td>
+                <td>12th Pass</td>
+            </tr>
+
+            <tr>
+                <td>BBA</td>
+                <td>3 Years</td>
+                <td>12th Pass</td>
+            </tr>
+
+        </table>
+
+        <h2>Student Admission Form</h2>
+
+        <form action="submit.php" method="post">
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label>Full Name:</label><br>
+                <input type="text" name="name"
+                    required minlength="3">
+                <br><br>
+
+                <label>Email:</label><br>
+                <input type="email" name="email" required>
+                <br><br>
+
+                <label>Mobile:</label><br>
+                <input type="tel" name="mobile"
+                    pattern="[0-9]{10}" required>
+                <br><br>
+
+                <label>Date of Birth:</label><br>
+                <input type="date" name="dob" required>
+                <br><br>
+
+                Gender:<br>
+                <input type="radio" name="gender"
+                    value="male" required> Male
+
+                <input type="radio" name="gender"
+                    value="female"> Female
+
+                <input type="radio" name="gender"
+                    value="other"> Other
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Details</legend>
+
+                <label>Select Course:</label><br>
+
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BBA">BBA</option>
+                </select>
+
+                <br><br>
+
+                <label>12th Percentage:</label><br>
+
+                <input type="number" name="percentage"
+                    min="0" max="100" required>
+
+                <br><br>
+
+                <label>Address:</label><br>
+
+                <textarea name="address"
+                    rows="4" required></textarea>
+
+                <br><br>
+
+                <label>Upload Documents:</label><br>
+
+                <input type="file" name="documents">
+
+            </fieldset>
+
+            <br>
+
+            <input type="checkbox" required>
+            I confirm that all information is correct.
+
+            <br><br>
+
+            <button type="submit">
+                Submit Application
+            </button>
+
+            <button type="reset">
+                Reset Form
+            </button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>

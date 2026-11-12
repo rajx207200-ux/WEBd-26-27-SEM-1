@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested Table</title>
+
+    <style>
+        .container {
+            overflow-x: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Student Details</h1>
+
+    <div class="container">
+
+        <table>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Subject Details</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Aman</td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>Maths</td>
+                            <td>85</td>
+                        </tr>
+
+                        <tr>
+                            <td>Physics</td>
+                            <td>90</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
