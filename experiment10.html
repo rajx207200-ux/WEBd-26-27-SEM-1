@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Table Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #d9d9d9;
+            color: #111;
+        }
+
+        .layout-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .nav-row td {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 14px 24px;
+            vertical-align: middle;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            text-align: center;
+        }
+
+        .nav-links a {
+            color: #dcdcdc;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        .nav-actions {
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .nav-actions a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 14px;
+            font-size: 14px;
+        }
+
+        .content-cell {
+            padding: 20px 24px;
+            height: 360px;
+            vertical-align: top;
+        }
+
+        .content-cell h1 {
+            margin: 0 0 6px;
+            font-size: 22px;
+        }
+
+        .content-cell p {
+            margin: 0;
+            font-size: 14px;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .nav-row td,
+            .nav-links,
+            .nav-actions {
+                display: block;
+                text-align: left;
+                padding: 8px 16px;
+            }
+
+            .nav-links a {
+                display: inline-block;
+                margin: 4px 10px 4px 0;
+            }
+
+            .nav-actions a {
+                margin: 0 12px 0 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <table class="layout-table">
+        <tr class="nav-row">
+            <td><a href="#" class="logo">ShopEase</a></td>
+            <td class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Categories</a>
+                <a href="#">Deals</a>
+                <a href="#">Contact</a>
+            </td>
+            <td class="nav-actions">
+                <a href="#">Cart &#128722;</a>
+                <a href="#">Login</a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" class="content-cell">
+                <h1>Welcome to ShopEase!</h1>
+                <p>Your one-stop destination for all shopping needs.</p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #d9d9d9;
+            margin: 0;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .form-container {
+            width: 340px;
+            background-color: #c8c8c8;
+            border: 1px solid #666;
+            padding: 20px 24px;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 0 0 18px;
+            font-size: 18px;
+            color: #111;
+        }
+
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            text-align: center;
+            font-size: 12px;
+            margin-bottom: 3px;
+            color: #111;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 4px 6px;
+            font-size: 12px;
+            border: 1px solid #666;
+            background-color: #e6e6e6;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 75px;
+            resize: vertical;
+        }
+
+        .btn-group {
+            text-align: center;
+            margin-top: 16px;
+        }
+
+        button {
+            padding: 4px 10px;
+            font-size: 12px;
+            margin: 0 3px;
+            border: 1px solid #444;
+            background-color: #e0e0e0;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #cccccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Hotel Room Booking Form</h2>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="checkin">Check-in Date:</label>
+                <input type="date" id="checkin" name="checkin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="checkout">Check-out Date:</label>
+                <input type="date" id="checkout"

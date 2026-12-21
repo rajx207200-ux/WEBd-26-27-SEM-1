@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navigation Menu - Experiment 7</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        /* Outer Container */
+        .container {
+            border: 1px solid black;
+            width: 100%;
+        }
+
+        /* 1. display: block (Full-width Header) */
+        header {
+            display: block;
+            width: 100%;
+            background-color: #d3d3d3;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 20px;
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+
+        /* 2. display: inline (Text within a line) */
+        header span {
+            display: inline;
+            color: red;
+        }
+
+        /* Navigation Section */
+        .nav-section {
+            padding: 15px;
+            background-color: #ffffff;
+        }
+
+        /* 3. display: inline-block (Horizontal menu items) */
+        .inline-block-nav a {
+            display: inline-block;
+            background-color: #add8e6;
+            color: black;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin-right: 5px;
+            margin-bottom: 10px;
+            border-radius: 3px;
+        }
+
+        /* 4. float: left (Side-by-side links) */
+        .float-nav a {
+            float: left;
+            background-color: #90ee90;
+            color: black;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin-right: 5px;
+            border-radius: 3px;
+        }
+
+        /* 5. clear: both (Prevents overlap after floated elements) */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header using block and inline -->
+        <header>
+            My <span>Website</span> Navigation
+        </header>
+
+        <div class="nav-section">
+            <!-- First Menu using inline-block -->
+            <div class="inline-block-nav">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <!-- Second Menu using float -->
+            <div class="float-nav">
+                <a href="#">Dashboard</a>
+                <a href="#">Profile</a>
+                <a href="#">Messages</a>
+                <a href="#">Logout</a>
+            </div>
+
+            <!-- Clear property to fix layout height -->
+            <div class="clear"></div>
+        </div>
+    </div>
+
+</body>
+</html>
