@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Plans</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f3fa;
+}
+
+.container {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 16px;
+    margin-bottom: 55px;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 28px;
+    max-width: 900px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.plan {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 13px;
+    padding: 35px 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.plan h2 {
+    color: #333;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.plan h3 {
+    color: #287bc8;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.plan p {
+    color: #666;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee;
+}
+
+button {
+    background-color: #287bc8;
+    color: white;
+    border: none;
+    padding: 13px 27px;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 26px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #155da0;
+}
+
+.popular {
+    border: 2px solid #287bc8;
+    transform: scale(1.04);
+    width: 100%;
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #287bc8;
+    color: white;
+    padding: 7px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .popular {
+        transform: scale(1);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Choose Your Plan</h1>
+    <p class="subtitle">Select the best plan for your needs</p>
+
+    <div class="pricing-container">
+
+        <div class="plan">
+            <h2>Basic</h2>
+            <h3>Rs. 0</h3>
+            <p>1 Project</p>
+            <p>Basic Features</p>
+            <p>Community Support</p>
+            <button>Get Started</button>
+        </div>
+
+        <div class="plan popular">
+            <span class="badge">Popular</span>
+            <h2>Pro</h2>
+            <h3>Rs. 499</h3>
+            <p>10 Projects</p>
+            <p>Advanced Features</p>
+            <p>Email Support</p>
+            <button>Choose Pro</button>
+        </div>
+
+ <div class="plan">
+  <h2>Team</h2>
+ <h3>Rs. 999</h3>
+ <p>Unlimited Projects</p>
+<p>All Features</p>
+ <p>Priority Support</p>
+      <button>Choose Team</button>
+ </div>
+
+    </div>
+</div>
+
+</body>
+</html>
